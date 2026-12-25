@@ -29,7 +29,7 @@ Right-click for settings:
 
 ```bash
 omarchy plugin add https://github.com/pedrotalaia/omarchy-activity.git --enable
-omarchy bar put pedrotalaia.activity --section right
+omarchy bar put omarchy-activity --section right
 ```
 
 ## Usage
@@ -44,12 +44,12 @@ omarchy bar put pedrotalaia.activity --section right
 Right-click the widget, or use the CLI (values persist in `~/.config/omarchy/shell.json`):
 
 ```bash
-omarchy bar set pedrotalaia.activity showTemp true --json
-omarchy bar set pedrotalaia.activity showNet true --json
-omarchy bar set pedrotalaia.activity cpuWarn 70 --json
-omarchy bar set pedrotalaia.activity diskPath /home
+omarchy bar set omarchy-activity showTemp true --json
+omarchy bar set omarchy-activity showNet true --json
+omarchy bar set omarchy-activity cpuWarn 70 --json
+omarchy bar set omarchy-activity diskPath /home
 
-omarchy bar get pedrotalaia.activity interval
+omarchy bar get omarchy-activity interval
 ```
 
 | Key | Default | Meaning |
@@ -85,4 +85,4 @@ python3 -m unittest discover tests
 
 If the bar shows the word `label` in place of the stats after an update, the shell is still running the old widget. Restart it with `omarchy restart shell`.
 
-Versions before 1.3 had the ID `pirate.activity`. To move over, remove the old one with `omarchy plugin remove pirate.activity`, then install as above.
+Earlier versions had the ID `pirate.activity` (up to 1.2) or `pedrotalaia.activity` (1.3). To move over, remove the old one with `omarchy plugin remove <old id>`, then install as above.

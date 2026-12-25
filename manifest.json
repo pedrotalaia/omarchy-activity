@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "pedrotalaia.activity",
+  "id": "omarchy-activity",
   "name": "Omarchy Activity",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": "pedrotalaia",
   "description": "Live CPU, memory, temperature, GPU, disk, network, load and swap in the bar",
   "kinds": ["bar-widget"],
