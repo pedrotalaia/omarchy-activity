@@ -1,12 +1,12 @@
-# pirate.activity
+# Omarchy Activity
 
 ```text
-       _           _                    _   _       _ _
- _ __ (_)_ __ __ _| |_ ___    __ _  ___| |_(_)_   _(_) |_ _   _
-| '_ \| | '__/ _` | __/ _ \  / _` |/ __| __| \ \ / / | __| | | |
-| |_) | | | | (_| | ||  __/ | (_| | (__| |_| |\ V /| | |_| |_| |
-| .__/|_|_|  \__,_|\__\___|  \__,_|\___|\__|_| \_/ |_|\__|\__, |
-|_|                                                       |___/
+                                _                        _   _       _ _
+  ___  _ __ ___   __ _ _ __ ___| |__  _   _    __ _  ___| |_(_)_   _(_) |_ _   _
+ / _ \| '_ ` _ \ / _` | '__/ __| '_ \| | | |  / _` |/ __| __| \ \ / / | __| | | |
+| (_) | | | | | | (_| | | | (__| | | | |_| | | (_| | (__| |_| |\ V /| | |_| |_| |
+ \___/|_| |_| |_|\__,_|_|  \___|_| |_|\__, |  \__,_|\___|\__|_| \_/ |_|\__|\__, |
+                                      |___/                                |___/
 ```
 
 Live system usage on the Omarchy top bar: CPU, memory, CPU temperature, GPU, disk, network, load and swap. Pick the ones you want. Click opens Activity Monitor (`btop`); right-click opens settings.
@@ -29,7 +29,7 @@ Right-click for settings:
 
 ```bash
 omarchy plugin add https://github.com/pedrotalaia/omarchy-activity.git --enable
-omarchy bar put pirate.activity --section right
+omarchy bar put pedrotalaia.activity --section right
 ```
 
 ## Usage
@@ -44,12 +44,12 @@ omarchy bar put pirate.activity --section right
 Right-click the widget, or use the CLI (values persist in `~/.config/omarchy/shell.json`):
 
 ```bash
-omarchy bar set pirate.activity showTemp true --json
-omarchy bar set pirate.activity showNet true --json
-omarchy bar set pirate.activity cpuWarn 70 --json
-omarchy bar set pirate.activity diskPath /home
+omarchy bar set pedrotalaia.activity showTemp true --json
+omarchy bar set pedrotalaia.activity showNet true --json
+omarchy bar set pedrotalaia.activity cpuWarn 70 --json
+omarchy bar set pedrotalaia.activity diskPath /home
 
-omarchy bar get pirate.activity interval
+omarchy bar get pedrotalaia.activity interval
 ```
 
 | Key | Default | Meaning |
@@ -84,3 +84,5 @@ python3 -m unittest discover tests
 ## Troubleshooting
 
 If the bar shows the word `label` in place of the stats after an update, the shell is still running the old widget. Restart it with `omarchy restart shell`.
+
+Versions before 1.3 had the ID `pirate.activity`. To move over, remove the old one with `omarchy plugin remove pirate.activity`, then install as above.

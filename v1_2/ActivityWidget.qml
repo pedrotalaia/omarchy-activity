@@ -7,7 +7,7 @@ import qs.Ui
 
 BarWidget {
   id: root
-  moduleName: "pirate.activity"
+  moduleName: "pedrotalaia.activity"
 
   // Latest reading per metric; null when this machine can't report it.
   property var sample: ({})
