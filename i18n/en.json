@@ -1,4 +1,15 @@
 {
-  "tooltip": "CPU %1% · Memory %2%\nClick to open Activity Monitor",
-  "label": "󰻠 %1%  󰍛 %2%"
+  "cpuLine": "CPU %1%",
+  "memLine": "Memory %1%",
+  "hintOpen": "Click: Activity Monitor · Right-click: settings",
+  "hintSettings": "Click or right-click: settings",
+  "settingsTitle": "Activity",
+  "showCpu": "Show CPU",
+  "showMem": "Show memory",
+  "showIcons": "Show icons",
+  "clickOpens": "Click opens monitor",
+  "clickOpensHint": "When off, click opens these settings",
+  "interval": "Refresh every (seconds)",
+  "cpuWarn": "CPU warn at (%)",
+  "memWarn": "Memory warn at (%)"
 }

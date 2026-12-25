@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "pirate.activity",
   "name": "Activity",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "pirate",
-  "description": "Live CPU and memory usage; click opens Activity Monitor",
+  "description": "Live CPU and memory usage with configurable display and thresholds",
   "kinds": ["bar-widget"],
   "entryPoints": {
-    "barWidget": "BarWidget.qml"
+    "barWidget": "widget/ActivityWidget.qml"
   },
   "barWidget": {
     "displayName": "Activity",
